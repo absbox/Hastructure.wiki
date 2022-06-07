@@ -15,4 +15,9 @@ the cashflow will be aggregated base on the interval above.
 By end of each interval dates, the cashflow collected durng that period will be depsoited to `accounts` base on the `collection mapping`.
 
 ### Run Waterfall
+#### When running waterfall
+`payment interval` & `closing date` => generate a list of dates that executes the waterfall sequence.
 
+[2022-9-15,2022-12-15,.... ]
+
+the `Engine` will run the payment sequence of the `waterfall` to distribute the cash to expenses and bonds
