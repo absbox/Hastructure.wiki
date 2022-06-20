@@ -1,4 +1,5 @@
-#### Why yet another cashflow engine
+### Why yet another cashflow engine
+#### Why Haskell ?
 I've tried with `clojure` and `python` to develop cashflow engine for structured finance 
 while it is quite challenging: 
 
@@ -11,9 +12,10 @@ base as it is heavily relying on `core.match`/pattern match, unfortunately that 
 
 `PyABS/python` has introduced the pattern matching in 3.10 to solve that and having a great community support like `numpy/pandas` library. While it failed in maintenance cost : it is hard to refactor and scale up the code base in line with the complexity world of structured finance. A minor changes in code may secretly introduce bugs if there isn't any rigorous testing framework in place. 
 
-Both two language created a lot of headache with dynamic programming language: every time a new feature introduced, there were some landmines created and will explode in runtime some day.
+Both two languages created a lot of headache with dynamic programming language: every time a new feature introduced, there were some landmines created and will explode in runtime some day.
 
 After months of hunting(actually years) => `haskell` is quite nice fit IMHO.
+
 * Modelling capability => Most important
   For example, `Account` may or may not bear interest. In Python
     ```haskell
@@ -38,7 +40,4 @@ After months of hunting(actually years) => `haskell` is quite nice fit IMHO.
     ```
 
   it just would ease the way to handle the complexity of building cashflow models for ABS/MBS
-
-* `type /compiler` check ease the brain work and let me focus the business logic instead of breaches caused by refactoring
-* Built-in support for pattern matching
-* High performance 
+#### Why Another Cashflow Engine ?
