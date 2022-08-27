@@ -4,17 +4,17 @@ I've tried with `clojure` and `python` to develop cashflow engine for structured
 while it is quite challenging: 
 
 cashflow in structured finance involves hundreds of data types(either asset types in the pool or tranches type), it also involves with differnt fee types and account types.
-all of these combination types will boost the complexity of computation and poses a huge burden on brain.
+all of these combination types will boost the complexity of computation and poses a huge burden on brain as well as maintenance cost.
 
 I tried with `clojucture/clojure` which prevails in nested data structure using `specter`, it is a killer in dealing with `deal/transaction` 
-as it has nested components like `pool` `assets` `bond/liabilities` `fees` etc. But I failed to continue expanding as the code
-base as it is heavily relying on `core.match`/pattern match, unfortunately that package seems slowing and no-one is fixing backlog issues. 
+as it has nested components like `pool` `assets` `bond/liabilities` `fees` etc. But I failed to continue expanding as it is heavily relying on `core.match`/pattern match, unfortunately that package seems slowing and no one is going to fix backlog issues. 
 
 `PyABS/python` has introduced the pattern matching in 3.10 to solve that and having a great community support like `numpy/pandas` library. While it failed in maintenance cost : it is hard to refactor and scale up the code base in line with the complexity world of structured finance. A minor changes in code may secretly introduce bugs if there isn't any rigorous testing framework in place. 
 
 Both two languages created a lot of headache with dynamic programming language: every time a new feature introduced, there were some landmines created and will explode in runtime some day.
 
-After months of hunting(actually years) => `haskell` is quite nice fit IMHO.
+After months of hunting(actually years) => `haskell` is quite niche fit IMHO.
+
 
 * Modelling capability => Most important
   For example, `Account` may or may not bear interest. In Python
@@ -40,4 +40,3 @@ After months of hunting(actually years) => `haskell` is quite nice fit IMHO.
     ```
 
   it just would ease the way to handle the complexity of building cashflow models for ABS/MBS
-#### Why Another Cashflow Engine ?
