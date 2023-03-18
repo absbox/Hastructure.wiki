@@ -1,0 +1,13 @@
+## Background 
+
+`Haskell` is great & proven language in decades, while it is not getting enough attention compairing with `C/C++` / `Java` or `Python`. If you happend to be a `Haskell` shop, congratulations ! You will be using this library seamlessly ! If not , don't worry, there are plenty ways of enjoing `Hastructure` ! 
+
+### HTTP
+
+The most common or easy way is `HTTP/REST` service via just one liner solution -> pull the docker image !
+
+    docker pull yellowbean/hastructure:latest
+    docker run -p 5000:8081 yellowbean/hastructure ## well, it's two lines
+
+Then the `REST` service is running at `8081` , you are good to go !
+
