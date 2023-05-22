@@ -13,5 +13,5 @@ Then the `REST` service is running at `8081` , you are good to go !
 
 ### Swagger support
 
-swagger is being shipped alongside in the root folder.
+swagger is being shipped alongside in the root folder. https://github.com/yellowbean/Hastructure/blob/master/swagger.json
 
