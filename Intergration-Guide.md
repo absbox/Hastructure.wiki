@@ -7,7 +7,11 @@
 The most common or easy way is `HTTP/REST` service via just one liner solution -> pull the docker image !
 
     docker pull yellowbean/hastructure:latest
-    docker run -p 5000:8081 yellowbean/hastructure ## well, it's two lines
+    docker run -p 5000:8081 yellowbean/hastructure 
 
 Then the `REST` service is running at `8081` , you are good to go !
+
+### Swagger support
+
+swagger is being shipped alongside in the root folder.
 
