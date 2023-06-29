@@ -11,7 +11,20 @@ The most common or easy way is `HTTP/REST` service via just one liner solution -
 
 Then the `REST` service is running at `8081` , you are good to go !
 
-### Swagger support
+#### Endpoints
 
-swagger is being shipped alongside in the root folder. https://github.com/yellowbean/Hastructure/blob/master/swagger.json
+##### runDeal
+##### runMultiDeal
+##### runPool
+##### runAsset
+##### runDate
+it's just a playground for user to what would <datePattern> look like
+
+
+
+
+
+### OpenAPI spec
+
+OpenAPI spec is being shipped alongside in the root folder. https://github.com/yellowbean/Hastructure/blob/master/swagger.json
 
