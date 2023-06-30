@@ -23,9 +23,15 @@ Then the `RESTful` service is running at `8081` , you are good to go !
 
 it's just a playground for user to what would <datePattern> look like.
 
+## Support
 
+In current stage, new features are major priorities and thus there isn't much time for writing the Haskell documents. There are two options:
+
+* Using `[absbox](https://github.com/yellowbean/AbsBox)` , it is just a wrapper to build json request sends to `Hastructure` server and it is shipped with fairly good documentation to start with.
+* I'm happy to prepare for web conference to assist.
 
 
 ### OpenAPI spec
+
 OpenAPI spec is being shipped alongside in the root folder. https://github.com/yellowbean/Hastructure/blob/master/swagger.json
 
