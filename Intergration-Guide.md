@@ -27,7 +27,7 @@ it's just a playground for user to what would <datePattern> look like.
 
 In current stage, new features are major priorities and thus there isn't much time for writing the Haskell documents. There are two options:
 
-* Using [absbox](https://github.com/yellowbean/AbsBox) , it is just a wrapper to build request then sends to `Hastructure` server and it was shipped with fairly good documentation [absbox-doc](https://absbox-doc.readthedocs.io/en/latest/).
+* Using [absbox](https://github.com/yellowbean/AbsBox) , it is just a wrapper to build request then sends to `Hastructure` server and it was shipped with fairly good documentation [absbox-doc](https://absbox-doc.readthedocs.io/en/latest) .
 
 * I'm happy to prepare for web meeting to assist.
 
