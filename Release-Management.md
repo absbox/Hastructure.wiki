@@ -2,7 +2,7 @@
 
 `Hastructure` adopts similar strategy of `Ubuntu`, there are three version outstanding:
 
-* `LTS` -> which keeps backward compatible API with hotfix only, the support covers 3 year horizon
+* `LTS` -> which keeps backward compatible API with hotfix only, the support covers 3 year since first release.
 * `Stable` -> may merge features from `Dev`, 
 * `Dev` -> actively being tested and including new features/APIs.
 
