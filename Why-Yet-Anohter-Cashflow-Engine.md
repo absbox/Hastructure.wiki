@@ -1,13 +1,20 @@
-structured finance involves hundreds of data types to reflect the real world transaction.
+There are couple "stable" commercial cashflow engines in the market, backed by vendors.
 
-The tooling to model these types is a huge challenge. I've tried to pilot with Python or Clojure unfortunately, neither of them works as expected .
+Why we need another one ? 
 
-Even through both of them are elegant in some way and easy to model the real world objects, but dynamic typing is disaster when trying to introduce more types. The drawback can be tackled if more people was involved, but unfortunately it is not realistic for this non-profit library.
+#### Open-Source
 
-The only option remains is a strictly static typed language.
+it's free, every one can use it ,no matter it is an established business or start-ups.
 
-* C++/Java is too verbose on the grammar wise, people will spend much of time reading the code per-se while failed to focus on the business logic.
+#### Transparency
 
-`Haskell` 's fantastic typing mechanism and pattern matching is perfect to handle hundreds of types in structured finance world . Its concise syntax would free user's energy and focus on business logic. 
+The analytical code logic is being exposed to everyone. There is no secret adjustment on numbers or bugs hidden in closed-source solution.
+Result is explainable to auditor/regulatory.
 
-BTW:  learning `Haskell` is easy ,don't be scared !
+#### No-Lock in risk
+
+As structured business is evolving, which impose rapid changes in cashflow engine. User shouldn't be lock-in by a 5 year service agreement or excuse like "it's cost too much to jump into another cashflow engine"
+
+#### No technical debt
+
+Most of cashflow engine the marketplace are seasoned, while `Hastructure` was born at May/2022 with lesson learned from `Clojucture`. It was built with powerful modelling capabilities from `Haskell` which means, it mean to be in service in next 20 yrs !
