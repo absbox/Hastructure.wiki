@@ -1,14 +1,15 @@
 
 ### Maintenance
 
-I've been tried with `Python` and `Clojure` . Dynamic programming languages are not best fit as in structured finance, we are expected lots of combination of data models. It may look efficient to start with dynamic but it ultimately become extremely hard to maintain, especially with more types of fee/bonds/payment types were included.
+I've been tried with `Python` and `Clojure` . Dynamic programming languages are not best fit in structured finance, where we are expected lots of combination of data models. It may look efficient to start with dynamic but it ultimately become extremely hard to maintain, especially with more types of fee/bonds/payment types were included.
 
 ### Data Modelling
 
-Haskell prevails in data models with ADT/Recursive types and static type checking , which ensure the correctness and concise data modelling.
+Haskell prevails in data models with ADT/Recursive types and static type checking , which ensure the correctness and concise data modeling.
 
 #### Recursive Type -> <Formula> 
-In structured finance there are many calculation/ratios involved, which is a number derived from from another. the `derived` can be a `sum`  or a `multiplier` ,with `rounding` , or a `cap` or a `floor`. All these calculation can't be done in language like Java except writing hundreds line of boilerplate codes. With Haskell, it can easily express like :
+
+In structured finance there are many calculation/ratios involved, which is a number derived from from another. the `derived` can be a `sum`  or a `multiplier` ,with `rounding` , or a `cap` or a `floor`. All these calculation could be done in language like Java with writing hundreds line of boilerplate codes. With Haskell, it can easily represents like :
 
     Value  =  Pool Float
            |  Bond Float
@@ -28,7 +29,7 @@ Here is another example with `Deal Status`
                 | Revolving
                 | Amortizing
 
-Here, the `Preclosing` precedes either `Revolving` or `Amortizing`, the recursive type is concise in expressing this. Otherwise
+Here, the `Preclosing` precedes either `Revolving` or `Amortizing`, the recursive type is concise in expressing this. Without recursive types :
 
     data Status = PreclosingRevolving
                 | PreclosingAmortizing
