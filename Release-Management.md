@@ -1,3 +1,10 @@
+## Change Logs
+
+* `New` -> Noticeable cool stuff to users
+* `ENHANCEMENT` -> Invisible to user but makes something better 
+* `BREAK` -> code change required from user
+* `FIX` -> no code change but result calculated changed
+
 ## Versions
 
 `Hastructure` adopts similar strategy of `Ubuntu`, there are three version outstanding:
