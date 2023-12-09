@@ -42,3 +42,7 @@ there is a state of art library in `Clojure` `specter` which is great handling d
 
 ### Performance
 Given the native compiling, the performance is comforting.
+
+### State Management
+
+![image](https://github.com/yellowbean/Hastructure/assets/1008321/92e6b542-8253-4a75-8a29-ad7624f21188)
