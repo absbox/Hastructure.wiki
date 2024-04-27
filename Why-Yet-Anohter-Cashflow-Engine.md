@@ -15,12 +15,16 @@ Every single result is explainable to auditor/regulatory.
 #### No-Lock in risk
 
 As structured finance business is evolving, which impose rapid changes in cashflow engine to accommodate new asset types, SPV structure.
-User shouldn't be lock-in by a 5 year service agreement or excuse like "it's cost too much to jump into another cashflow engine"
+User shouldn't be lock-in by a 5 year service agreement or excuses like "it's cost too much to jump into another cashflow engine"
 
 #### No technical debt
 
-Most of cashflow engine the marketplace are seasoned, while `Hastructure` was born at May/2022 with lesson learned from `Clojucture` and `PyABS`. It was built with powerful modelling capabilities from `Haskell`,it is able to accommodate modern deal structures and new asset types. i.e
+Most of cashflow engine the marketplace are seasoned, while `Hastructure` was born at May/2022 with lesson learned from `Clojucture` and `PyABS`. It was built with powerful modeling capabilities from `Haskell`,it is able to accommodate modern deal structures and new asset types. i.e
 
 * irregular waterfall execution period
 * revolving structure
 * etc..
+
+#### is it `cutting edge` `industry leading` ?
+
+well, everyone claims that
