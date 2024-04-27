@@ -8,6 +8,8 @@ it's free, every one can use it ,no matter it is an established business or star
 
 Why it is being charged for a license fee if the software just told user how to calculate bond interest ? or how to calculate a fee ? 
 
+If [PostgreSQL](https://www.postgresql.org/) is succeeding role of Oracle database, what's next cashflow engine for structured finance ? 
+
 
 #### Transparency
 
