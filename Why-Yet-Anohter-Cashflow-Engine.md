@@ -6,6 +6,9 @@ Why we need another one ?
 
 it's free, every one can use it ,no matter it is an established business or start-up. Everyone can raise Pull Request to fix bugs( hopefully there isn't any) or adding new features.
 
+Why it is being charged for a license fee if the software just told user how to calculate bond interest ? or how to calculate a fee ? 
+
+
 #### Transparency
 
 The analytical code logic is being exposed to everyone. There is no secret adjustment on numbers or bugs hidden in closed-source software.
