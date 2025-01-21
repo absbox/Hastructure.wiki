@@ -1,6 +1,6 @@
 There are couple **stable** commercial cashflow engines in the market.
 
-Why we need another one ? 
+Why do we need another one ? 
 
 #### Open-Source
 
@@ -13,8 +13,7 @@ If [PostgreSQL](https://www.postgresql.org/) is succeeding role of Oracle databa
 
 #### Transparency
 
-The analytical code logic is being exposed to everyone. There is no secret adjustment on numbers or bugs hidden in closed-source software.
-Every single result is explainable to auditor/regulatory.
+The analytical code logic is being exposed to everyone. There is no secret adjustment on numbers or bugs hidden in closed-source software. Every single result is explainable to auditor/regulatory.
 
 
 #### No-Lock in risk
@@ -24,12 +23,8 @@ User shouldn't be lock-in by a 5 year service agreement or excuses like "it's co
 
 #### No technical debt
 
-Most of cashflow engine the marketplace are seasoned, while `Hastructure` was born at May/2022 with lesson learned from `Clojucture` and `PyABS`. It was built with powerful modeling capabilities from `Haskell`,it is able to accommodate modern deal structures and new asset types. i.e
+Most of cashflow engine the marketplace are seasoned, while `Hastructure` was born at May/2022 with lesson learned from `Clojucture` and `PyABS`. It was built with powerful modeling capabilities from `Haskell`, it is able to accommodate modern deal structures and new asset types. i.e
 
 * irregular waterfall execution period
 * revolving structure
 * etc..
-
-#### is it `cutting edge` `industry leading` ?
-
-well, everyone claims that
