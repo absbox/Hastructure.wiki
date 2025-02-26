@@ -21,7 +21,7 @@ The analytical code logic is being exposed to everyone. There is no secret adjus
 As structured finance business is evolving, which impose rapid changes in cashflow engine to accommodate new asset types, SPV structure.
 User shouldn't be lock-in by a 5 year service agreement or excuses like "it's cost too much to jump into another cashflow engine"
 
-All input and output data to/from the engine are JSON-based. No secret /proprietary data/solution would lock user. 
+All input and output data to/from the engine are JSON-based. No secret /proprietary data/solution would lock user and easy to migrate  INTO or FROM `Hastructure`
 
 
 #### No technical debt
